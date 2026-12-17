@@ -1,6 +1,6 @@
 cask "claude-usage-monitor" do
-  version "2.2.1"
-  sha256 "c6cc83ed33d7f40e3624f6673df7811cfea05cdb273f59c24bfdf4f786e77a60"
+  version "2.3.2"
+  sha256 "b6c9bf9b5b9f1908d46424e83369eeb5ed454ac6bd7269b7f4cf030daa3f093d"
 
   url "https://github.com/theDanButuc/Claude-Usage-Monitor/releases/download/v#{version}/ClaudeUsageMonitor-v#{version}.dmg"
   name "Claude Usage Monitor"
