@@ -18,6 +18,9 @@ cask "claude-usage-monitor" do
   end
 
   zap trash: [
+    "~/Library/Caches/com.yourname.ClaudeUsageMonitor",
+    "~/Library/HTTPStorages/com.yourname.ClaudeUsageMonitor",
+    "~/Library/HTTPStorages/com.yourname.ClaudeUsageMonitor.binarycookies",
     "~/Library/Preferences/com.yourname.ClaudeUsageMonitor.plist",
     "~/Library/WebKit/com.yourname.ClaudeUsageMonitor",
   ]
