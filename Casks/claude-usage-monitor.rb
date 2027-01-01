@@ -11,12 +11,6 @@ cask "claude-usage-monitor" do
 
   app "ClaudeUsageMonitor.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/ClaudeUsageMonitor.app"],
-                   sudo: false
-  end
-
   zap trash: [
     "~/Library/Caches/com.yourname.ClaudeUsageMonitor",
     "~/Library/HTTPStorages/com.yourname.ClaudeUsageMonitor",
